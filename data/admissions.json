@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0-github-native",
-  "generated_at": "2026-11-28T10:40:43.144Z",
+  "generated_at": "2026-11-29T10:43:49.709Z",
   "timezone": "Asia/Kolkata",
   "sources": [
     {
@@ -18,7 +18,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-28T10:40:34.918Z",
+        "last_successful_check": "2026-11-29T10:43:41.620Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-06-10"
@@ -34,13 +34,13 @@
       "adapter": "jee_main_public_notices",
       "active": true,
       "http_status": "200",
-      "content_hash": "645e3233c0c755df86a06eba7ccaeb6363e7d8c6f094aa0c60e4e3b510292877",
-      "last_excerpt": "Clarification regarding submission of a fresh Online Application Form for JEE (Main) – 2027 (Session 1) | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610302102025182.pdf\nAdvisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1) | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610281658843201.pdf\nInviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg. | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf",
+      "content_hash": "80ca5b7f5100408e01e6761e788bd9f8656d4ba8154097f764fa5c69925c8227",
+      "last_excerpt": "Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) &#8211; 2027 (Session 1) &#8211; Reg. | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261127653356155.pdf\nClarification regarding submission of a fresh Online Application Form for JEE (Main) – 2027 (Session 1) | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610302102025182.pdf\nAdvisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1) | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610281658843201.pdf\nInviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg. | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf",
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-28T10:40:34.918Z",
-        "last_detected_change": "2026-11-24T12:44:06.503Z",
+        "last_successful_check": "2026-11-29T10:43:41.620Z",
+        "last_detected_change": "2026-11-29T10:43:41.620Z",
         "previous_verified_date": null,
         "current_verified_date": "2026-11-26"
       }
@@ -60,7 +60,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-28T10:40:34.918Z",
+        "last_successful_check": "2026-11-29T10:43:41.620Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-05-23"
@@ -81,7 +81,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-28T10:40:34.918Z",
+        "last_successful_check": "2026-11-29T10:43:41.620Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": null
@@ -102,7 +102,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-28T10:40:34.918Z",
+        "last_successful_check": "2026-11-29T10:43:41.620Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-03-31"
@@ -123,7 +123,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-28T10:40:34.918Z",
+        "last_successful_check": "2026-11-29T10:43:41.620Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": null
@@ -141,7 +141,7 @@
       "http_status": "ERR_FETCH",
       "content_hash": null,
       "last_excerpt": "Awaiting IAT 2027 notification (currently displaying 2026 cycle).",
-      "consecutive_failures": 5,
+      "consecutive_failures": 6,
       "last_error": "fetch failed",
       "verification_history": {
         "last_successful_check": "2026-11-24T01:30:00.000Z",
@@ -165,7 +165,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-28T10:40:34.918Z",
+        "last_successful_check": "2026-11-29T10:43:41.620Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-01-13"
@@ -186,7 +186,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-28T10:40:34.918Z",
+        "last_successful_check": "2026-11-29T10:43:41.620Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-01-22"
@@ -207,7 +207,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-28T10:40:34.918Z",
+        "last_successful_check": "2026-11-29T10:43:41.620Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2026-12-11"

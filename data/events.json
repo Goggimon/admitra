@@ -1,13 +1,27 @@
 {
   "last_run": {
-    "started_at": "2026-11-28T10:40:34.918Z",
-    "finished_at": "2026-11-28T10:40:43.144Z",
-    "duration_ms": 8226,
+    "started_at": "2026-11-29T10:43:41.620Z",
+    "finished_at": "2026-11-29T10:43:49.709Z",
+    "duration_ms": 8089,
     "sources_checked": 10,
     "sources_failed": 1,
-    "changes_detected": 0
+    "changes_detected": 1
   },
   "events": [
+    {
+      "id": "evt_f9a05e13952ddc4fa782",
+      "entity_type": "examination",
+      "entity_id": "exam_jeem",
+      "entity_name": "JEE Main",
+      "event_type": "general_update",
+      "title": "Unverified update on JEE Main",
+      "date": "2026-11-29",
+      "date_only": true,
+      "verification_status": "unverified",
+      "source_url": "https://jeemain.nta.nic.in/public-notices/",
+      "evidence": "+ Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) &#8211; 2027 (Session 1) &#8211; Reg. | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261127653356155.pdf",
+      "detected_at": "2026-11-29T10:43:41.620Z"
+    },
     {
       "id": "evt_c6548547226d0763bb15",
       "entity_type": "examination",
