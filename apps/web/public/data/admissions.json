@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0-github-native",
-  "generated_at": "2026-11-30T11:57:38.875Z",
+  "generated_at": "2026-12-01T19:39:07.545Z",
   "timezone": "Asia/Kolkata",
   "sources": [
     {
@@ -13,13 +13,13 @@
       "adapter": "unsw_intl_admissions",
       "active": true,
       "http_status": "200",
-      "content_hash": "4299a16ce1729fef068dba3d6fe23a4b38a83e5b2a849c27f6308074261fed53",
-      "last_excerpt": "2027 application dates\nApplications to study at UNSW Sydney across all 2027 terms are now open. Term 2 2027 Offshore closing: 25 Feb 2027; Term 3 2027 Offshore closing: 10 Jun 2027.",
+      "content_hash": "0932cf3cdbe78743d83174bd6e643936b8598ae9c62fe1ce368d9f5d6326f67e",
+      "last_excerpt": "2027 application dates</p>\n\">\n2027 application dates\nApplications to study at UNSW Sydney across all 2027 terms are now open. We encourage students who are interested in studying with us to apply early for their best chance to secure a place.\nApplicants are strongly encouraged to submit their applications and all required supporting documentation as early as possible to allow sufficient time for assessment. While we will make every effort to provide an admission outcome within the relevant offer timeframe, this cannot be guaranteed for applications submitted after the standard deadline or where outstanding documentation is provided late.\nApplications for both undergraduate and postgraduate programs\nUndergraduate and postgraduate coursework applications are accepted on an ongoing basis in accordance with Term application dates outlined below and offers are released on a rolling basis* (see below for indicative application processing times).\nTerm 1 2027 application and offer key dates</p>\n\">\nTerm 1 2027 application and offer key dates\nOffshore Onshore\nApplication closing date Sunday, 15 November 2026 Thursday, 14 January 2027\nLast day to receive an offer with  Genuine Student (GS) As",
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-30T11:57:30.777Z",
-        "last_detected_change": null,
+        "last_successful_check": "2026-12-01T19:38:58.516Z",
+        "last_detected_change": "2026-12-01T19:38:58.516Z",
         "previous_verified_date": null,
         "current_verified_date": "2027-06-10"
       }
@@ -34,13 +34,13 @@
       "adapter": "jee_main_public_notices",
       "active": true,
       "http_status": "200",
-      "content_hash": "80ca5b7f5100408e01e6761e788bd9f8656d4ba8154097f764fa5c69925c8227",
-      "last_excerpt": "Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) &#8211; 2027 (Session 1) &#8211; Reg. | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261127653356155.pdf\nClarification regarding submission of a fresh Online Application Form for JEE (Main) – 2027 (Session 1) | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610302102025182.pdf\nAdvisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1) | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610281658843201.pdf\nInviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg. | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf",
+      "content_hash": "645e3233c0c755df86a06eba7ccaeb6363e7d8c6f094aa0c60e4e3b510292877",
+      "last_excerpt": "Clarification regarding submission of a fresh Online Application Form for JEE (Main) – 2027 (Session 1) | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610302102025182.pdf\nAdvisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1) | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610281658843201.pdf\nInviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg. | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf",
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-30T11:57:30.777Z",
-        "last_detected_change": "2026-11-29T10:43:41.620Z",
+        "last_successful_check": "2026-12-01T19:38:58.516Z",
+        "last_detected_change": "2026-12-01T19:38:58.516Z",
         "previous_verified_date": null,
         "current_verified_date": "2026-11-26"
       }
@@ -60,7 +60,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-30T11:57:30.777Z",
+        "last_successful_check": "2026-12-01T19:38:58.516Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-05-23"
@@ -81,7 +81,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-30T11:57:30.777Z",
+        "last_successful_check": "2026-12-01T19:38:58.516Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": null
@@ -102,7 +102,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-30T11:57:30.777Z",
+        "last_successful_check": "2026-12-01T19:38:58.516Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-03-31"
@@ -123,7 +123,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-30T11:57:30.777Z",
+        "last_successful_check": "2026-12-01T19:38:58.516Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": null
@@ -141,7 +141,7 @@
       "http_status": "ERR_FETCH",
       "content_hash": null,
       "last_excerpt": "Awaiting IAT 2027 notification (currently displaying 2026 cycle).",
-      "consecutive_failures": 7,
+      "consecutive_failures": 8,
       "last_error": "fetch failed",
       "verification_history": {
         "last_successful_check": "2026-11-24T01:30:00.000Z",
@@ -165,7 +165,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-30T11:57:30.777Z",
+        "last_successful_check": "2026-12-01T19:38:58.516Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-01-13"
@@ -186,7 +186,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-30T11:57:30.777Z",
+        "last_successful_check": "2026-12-01T19:38:58.516Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-01-22"
@@ -207,7 +207,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-11-30T11:57:30.777Z",
+        "last_successful_check": "2026-12-01T19:38:58.516Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2026-12-11"
