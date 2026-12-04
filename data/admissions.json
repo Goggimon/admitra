@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0-github-native",
-  "generated_at": "2026-12-03T00:46:25.341Z",
+  "generated_at": "2026-12-04T03:23:41.261Z",
   "timezone": "Asia/Kolkata",
   "sources": [
     {
@@ -18,7 +18,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-03T00:46:17.028Z",
+        "last_successful_check": "2026-12-04T03:23:33.440Z",
         "last_detected_change": "2026-12-01T19:38:58.516Z",
         "previous_verified_date": null,
         "current_verified_date": "2027-06-10"
@@ -34,13 +34,13 @@
       "adapter": "jee_main_public_notices",
       "active": true,
       "http_status": "200",
-      "content_hash": "645e3233c0c755df86a06eba7ccaeb6363e7d8c6f094aa0c60e4e3b510292877",
-      "last_excerpt": "Clarification regarding submission of a fresh Online Application Form for JEE (Main) – 2027 (Session 1) | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610302102025182.pdf\nAdvisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1) | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610281658843201.pdf\nInviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg. | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf",
+      "content_hash": "80ca5b7f5100408e01e6761e788bd9f8656d4ba8154097f764fa5c69925c8227",
+      "last_excerpt": "Correction in Particulars of Online Application Form of Joint Entrance Examination(Main) &#8211; 2027 (Session 1) &#8211; Reg. | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261127653356155.pdf\nClarification regarding submission of a fresh Online Application Form for JEE (Main) – 2027 (Session 1) | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610302102025182.pdf\nAdvisory and Instructions regarding registration process for Joint Entrance Examination (Main) – 2027 (Session 1) | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610281658843201.pdf\nInviting Online Application form for the Joint Entrance Examination (JEE)-2027 (Session 1) – Reg. | https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024390682350.pdf",
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-03T00:46:17.028Z",
-        "last_detected_change": "2026-12-01T19:38:58.516Z",
+        "last_successful_check": "2026-12-04T03:23:33.440Z",
+        "last_detected_change": "2026-12-04T03:23:33.440Z",
         "previous_verified_date": null,
         "current_verified_date": "2026-11-26"
       }
@@ -60,7 +60,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-03T00:46:17.028Z",
+        "last_successful_check": "2026-12-04T03:23:33.440Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-05-23"
@@ -81,7 +81,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-03T00:46:17.028Z",
+        "last_successful_check": "2026-12-04T03:23:33.440Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": null
@@ -102,7 +102,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-03T00:46:17.028Z",
+        "last_successful_check": "2026-12-04T03:23:33.440Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-03-31"
@@ -123,7 +123,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-03T00:46:17.028Z",
+        "last_successful_check": "2026-12-04T03:23:33.440Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": null
@@ -141,7 +141,7 @@
       "http_status": "ERR_FETCH",
       "content_hash": null,
       "last_excerpt": "Awaiting IAT 2027 notification (currently displaying 2026 cycle).",
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "last_error": "fetch failed",
       "verification_history": {
         "last_successful_check": "2026-11-24T01:30:00.000Z",
@@ -165,7 +165,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-03T00:46:17.028Z",
+        "last_successful_check": "2026-12-04T03:23:33.440Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-01-13"
@@ -186,7 +186,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-03T00:46:17.028Z",
+        "last_successful_check": "2026-12-04T03:23:33.440Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-01-22"
@@ -202,13 +202,13 @@
       "adapter": "generic_static_html",
       "active": true,
       "http_status": "200",
-      "content_hash": "e4e7f9d4535d326c026874191758a5fda4c3d06c2109454078d814506197b7d9",
-      "last_excerpt": "Enrolling in Undergraduate School (Language of Instruction: English) | Enrolling in Undergraduate School | Undergraduate Admissions | Admissions | KYUSHU UNIVERSITY \n 入試・入学 \n Admissions \n Enrolling in Undergraduate School (Language of Instruction: English)\n TOP \n Admissions \n Undergraduate Admissions \n Enrolling in Undergraduate School \n Enrolling in Undergraduate School (Language of Instruction: English)\n Enrolling in Undergraduate School ( Language of Instruction: English )\n     Please note that we do NOT have a \"transfer system\" for this program. You need to start over from the first year with 0 credit after enrollment. \n Enrollment: October 2027\n Application Instructions 2027\n    < School of Interdisciplinary Science and Innovation > \n  Japanese Government (MEXT) Scholarship Information  (PDF) \n Application Instructions  (PDF) \n Application Form  (Excel)  Print it out in portrait orientation.\n < Engineering Programs > \n Application Instructions  (PDF) \n Application Form  (Excel) Print it out in portrait orientation.\n ★There are minimum requirements on the standardized test scores. Be sure to check the application instruction to see if your scores meet the  minimum. \n Proof of p",
+      "content_hash": "d84cce5938fbe2acf2517acfcbdc879d38bd1beaa15ae462e77d8f3234a48295",
+      "last_excerpt": "Enrolling in Undergraduate School (Language of Instruction: English) | Enrolling in Undergraduate School | Undergraduate Admissions | Admissions | KYUSHU UNIVERSITY \n 入試・入学 \n Admissions \n Enrolling in Undergraduate School (Language of Instruction: English)\n TOP \n Admissions \n Undergraduate Admissions \n Enrolling in Undergraduate School \n Enrolling in Undergraduate School (Language of Instruction: English)\n Enrolling in Undergraduate School ( Language of Instruction: English )\n New! Regarding inquiries for application procedure October 2027 \n If you have any questions about online registration, please refer to the following file. (PDF) \n If you are unable to find the anwsers, please contact us via email. \n nyu-inquiry@jimu.kyushu-u.ac.jp \n Please note that we do NOT have a \"transfer system\" for this program. You need to start over from the first year with 0 credit after enrollment. \n Enrollment: October 2027\n Application Instructions 2027\n < School of Interdisciplinary Science and Innovation > \n Japanese Government (MEXT) Scholarship Information (PDF) \n Application Instructions (PDF) \r\n Application Form (Excel) Print it out in portrait orientation.\n < Engineering Programs > \n Applic",
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-03T00:46:17.028Z",
-        "last_detected_change": null,
+        "last_successful_check": "2026-12-04T03:23:33.440Z",
+        "last_detected_change": "2026-12-04T03:23:33.440Z",
         "previous_verified_date": null,
         "current_verified_date": "2026-12-11"
       }

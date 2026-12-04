@@ -1,13 +1,27 @@
 {
   "last_run": {
-    "started_at": "2026-12-03T00:46:17.028Z",
-    "finished_at": "2026-12-03T00:46:25.341Z",
-    "duration_ms": 8313,
+    "started_at": "2026-12-04T03:23:33.440Z",
+    "finished_at": "2026-12-04T03:23:41.261Z",
+    "duration_ms": 7821,
     "sources_checked": 10,
     "sources_failed": 1,
-    "changes_detected": 0
+    "changes_detected": 2
   },
   "events": [
+    {
+      "id": "evt_cc5612842a996c58d5d8",
+      "entity_type": "university",
+      "entity_id": "uni_kyushu",
+      "entity_name": "Kyushu University",
+      "event_type": "general_update",
+      "title": "Unverified update on Kyushu University",
+      "date": "2026-12-04",
+      "date_only": true,
+      "verification_status": "unverified",
+      "source_url": "https://www.kyushu-u.ac.jp/en/admission/faculty/foreign/foreign10/",
+      "evidence": "+ New! Regarding inquiries for application procedure October 2027 | If you have any questions about online registration, please refer to the following file. (PDF) | If you are unable to find the anwsers, please contact us via email. | nyu-inquiry@jimu.kyushu-u.ac.jp | Please note that we do NOT have a \"transfer system\" for this program. You need to start over from the first year with 0 credit after enrollment. | Japanese Government (MEXT) Scholarship Information (PDF) | Application Instructions (PDF) | Application Form (Excel) Print it out in portrait orientation.\n- Please note that we do NOT have a \"transfer system\" for this program. You need to start over from the first year with 0 credit after enrollment. | Japanese Government (MEXT) Scholarship Information  (PDF) | Application Instructions  (PDF) | Application Form  (Excel)  Print it out in portrait orientation. | Application Instructions  (PDF)",
+      "detected_at": "2026-12-04T03:23:33.440Z"
+    },
     {
       "id": "evt_001d1948c85aa66649ce",
       "entity_type": "examination",
