@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0-github-native",
-  "generated_at": "2026-12-05T10:58:03.385Z",
+  "generated_at": "2026-12-06T10:38:32.792Z",
   "timezone": "Asia/Kolkata",
   "sources": [
     {
@@ -18,7 +18,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-05T10:57:46.389Z",
+        "last_successful_check": "2026-12-06T10:38:25.365Z",
         "last_detected_change": "2026-12-01T19:38:58.516Z",
         "previous_verified_date": null,
         "current_verified_date": "2027-06-10"
@@ -39,7 +39,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-05T10:57:46.389Z",
+        "last_successful_check": "2026-12-06T10:38:25.365Z",
         "last_detected_change": "2026-12-04T03:23:33.440Z",
         "previous_verified_date": null,
         "current_verified_date": "2026-11-26"
@@ -60,7 +60,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-05T10:57:46.389Z",
+        "last_successful_check": "2026-12-06T10:38:25.365Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-05-23"
@@ -81,7 +81,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-05T10:57:46.389Z",
+        "last_successful_check": "2026-12-06T10:38:25.365Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": null
@@ -102,7 +102,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-05T10:57:46.389Z",
+        "last_successful_check": "2026-12-06T10:38:25.365Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-03-31"
@@ -117,13 +117,13 @@
       "url": "https://www.comedk.org/",
       "adapter": "generic_static_html",
       "active": true,
-      "http_status": "ERR_FETCH",
+      "http_status": "200",
       "content_hash": "877d168c752595b90f95169677174ddb35ddca176f4cf706fb79753c2b0744da",
       "last_excerpt": "COMEDK | Karnataka Professional Colleges Foundation \r\n Our Helpline number: 7259466698, or Write to studenthelpdesk@comedk.org \n Counselling Process Document-2026\n Counselling Process Quick Guide-2026\n Frequently Asked Questions (FAQs)\nRound 3 Allotment\n Notifications \n Notification for Architecture 2026 Registration & Counselling Process Notified on 22.06.2026 \n Notification for starting COMEDK UGET 2026 Counselling Process. Notified on 29.05.2026 \n Important Links \n Engineering Cut Off Ranks after Round 2 Allotment. Notified on 07.08.2026 \n Architecture Seat Availability and Fee Details before start of Round 1. Notified on 06.08.2026 \n About us \n Karnataka Professional Colleges Foundation, in their endeavour to offer an effective, fair and objective testing procedure to determine merit of students seeking admission to the member institutions, have formed &ldquo;Consortium of Medical, Engineering and Dental Colleges of Karnataka&rdquo; (COMEDK).\n COMEDK has been assigned the task of organising a common entrance test for the academic year 2026-2027.\n COMEDK entrance test & publication of test score and rank list will be followed by centralized counseling (Single window system).\n UG",
-      "consecutive_failures": 1,
-      "last_error": "fetch failed",
+      "consecutive_failures": 0,
+      "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-04T03:23:33.440Z",
+        "last_successful_check": "2026-12-06T10:38:25.365Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": null
@@ -141,7 +141,7 @@
       "http_status": "ERR_FETCH",
       "content_hash": null,
       "last_excerpt": "Awaiting IAT 2027 notification (currently displaying 2026 cycle).",
-      "consecutive_failures": 11,
+      "consecutive_failures": 12,
       "last_error": "fetch failed",
       "verification_history": {
         "last_successful_check": "2026-11-24T01:30:00.000Z",
@@ -165,7 +165,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-05T10:57:46.389Z",
+        "last_successful_check": "2026-12-06T10:38:25.365Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-01-13"
@@ -186,7 +186,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-05T10:57:46.389Z",
+        "last_successful_check": "2026-12-06T10:38:25.365Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-01-22"
@@ -207,7 +207,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-05T10:57:46.389Z",
+        "last_successful_check": "2026-12-06T10:38:25.365Z",
         "last_detected_change": "2026-12-04T03:23:33.440Z",
         "previous_verified_date": null,
         "current_verified_date": "2026-12-11"
