@@ -1,10 +1,10 @@
 {
   "last_run": {
-    "started_at": "2026-12-07T11:50:15.386Z",
-    "finished_at": "2026-12-07T11:50:25.107Z",
-    "duration_ms": 9721,
+    "started_at": "2026-12-08T13:29:29.792Z",
+    "finished_at": "2026-12-08T13:29:39.033Z",
+    "duration_ms": 9241,
     "sources_checked": 10,
-    "sources_failed": 1,
+    "sources_failed": 0,
     "changes_detected": 0
   },
   "events": [
