@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0-github-native",
-  "generated_at": "2026-12-08T13:29:39.033Z",
+  "generated_at": "2026-12-09T15:10:03.589Z",
   "timezone": "Asia/Kolkata",
   "sources": [
     {
@@ -18,7 +18,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-08T13:29:29.792Z",
+        "last_successful_check": "2026-12-09T15:09:54.541Z",
         "last_detected_change": "2026-12-01T19:38:58.516Z",
         "previous_verified_date": null,
         "current_verified_date": "2027-06-10"
@@ -39,7 +39,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-08T13:29:29.792Z",
+        "last_successful_check": "2026-12-09T15:09:54.541Z",
         "last_detected_change": "2026-12-04T03:23:33.440Z",
         "previous_verified_date": null,
         "current_verified_date": "2026-11-26"
@@ -60,7 +60,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-08T13:29:29.792Z",
+        "last_successful_check": "2026-12-09T15:09:54.541Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-05-23"
@@ -81,7 +81,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-08T13:29:29.792Z",
+        "last_successful_check": "2026-12-09T15:09:54.541Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": null
@@ -102,7 +102,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-08T13:29:29.792Z",
+        "last_successful_check": "2026-12-09T15:09:54.541Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-03-31"
@@ -123,7 +123,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-08T13:29:29.792Z",
+        "last_successful_check": "2026-12-09T15:09:54.541Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": null
@@ -139,13 +139,13 @@
       "adapter": "generic_static_html",
       "active": true,
       "http_status": "200",
-      "content_hash": "03db930401eee46023ef479012c354a8ddea411e6f7d475e0666e6b65f3fb711",
-      "last_excerpt": "Home - Admissions Open 2027 | IISER Admissions 2027 \n IISER Admissions 2027\n &times; \n Home \n About IISER TVM \n Academic Programmes \n Admission Process \n Aptitude Test (IAT) Soon \n Eligibility Criteria \n Important Dates Soon \n Seat Matrix Soon \n Fees & SAF Refund Soon \n Closing Ranks Soon \n Forms & Certificates Soon \n Notices & Updates Soon \n Participating IISERs \n Alumni Journeys \n FAQs \n Contact & Helpdesk \n Apply Online Now \n &times; \n IISER Aptitude Test (IAT 2027) Soon \n Computer Based Test (CBT), 60 questions in Bio, Chem, Math, Phys\n Eligibility Criteria & Performance Requirements\n 10+2 science requirements, COBSE board recognition, minimum marks\n Seat Matrix 2027 (2,343 Seats) Soon \n Institute-wise distribution for BS-MS, BS in Economics, and B.Tech\n Application Fee & Seat Acceptance Fee (SAF) Soon \n SAF amount ₹ 35,000 / ₹ 17,500 and withdrawal refund rules\n Round-Wise Closing Ranks Soon \n Overall category closing ranks across Rounds 1 through 9\n Important Dates & Schedules Soon \n Application deadlines, exam dates, answer key, and counselling rounds\n Download Forms & Certificates Soon \n Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats\n Notices & Anno",
+      "content_hash": "4eb1ac65b7be0baeb97a5c8f21a38c0596f062864e57203626d481705fdc1615",
+      "last_excerpt": "Home - Admissions Open 2027 | IISER Admissions 2027 \n IISER Admissions 2027\n &times; \n Home \n About IISER TVM \n Academic Programmes \n Admission Process \n Aptitude Test (IAT) Soon \n Eligibility Criteria Soon \n Important Dates Soon \n Seat Matrix Soon \n Fees & SAF Refund Soon \n Closing Ranks Soon \n Forms & Certificates Soon \n Notices & Updates Soon \n Participating IISERs \n Alumni Journeys \n FAQs \n Contact & Helpdesk \n &times; \n IISER Aptitude Test (IAT 2027) Soon \n Computer Based Test (CBT), 60 questions in Bio, Chem, Math, Phys\n Eligibility Criteria & Performance Requirements Soon \n 10+2 science requirements, COBSE board recognition, minimum marks\n Seat Matrix 2027 (2,343 Seats) Soon \n Institute-wise distribution for BS-MS, BS in Economics, and B.Tech\n Application Fee & Seat Acceptance Fee (SAF) Soon \n SAF amount ₹ 35,000 / ₹ 17,500 and withdrawal refund rules\n Round-Wise Closing Ranks Soon \n Overall category closing ranks across Rounds 1 through 9\n Important Dates & Schedules Soon \n Application deadlines, exam dates, answer key, and counselling rounds\n Download Forms & Certificates Soon \n Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats\n Notices & Announcement",
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-08T13:29:29.792Z",
-        "last_detected_change": null,
+        "last_successful_check": "2026-12-09T15:09:54.541Z",
+        "last_detected_change": "2026-12-09T15:09:54.541Z",
         "previous_verified_date": null,
         "current_verified_date": null
       }
@@ -165,7 +165,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-08T13:29:29.792Z",
+        "last_successful_check": "2026-12-09T15:09:54.541Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-01-13"
@@ -186,7 +186,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-08T13:29:29.792Z",
+        "last_successful_check": "2026-12-09T15:09:54.541Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-01-22"
@@ -207,7 +207,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-08T13:29:29.792Z",
+        "last_successful_check": "2026-12-09T15:09:54.541Z",
         "last_detected_change": "2026-12-04T03:23:33.440Z",
         "previous_verified_date": null,
         "current_verified_date": "2026-12-11"

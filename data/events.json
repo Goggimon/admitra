@@ -1,13 +1,27 @@
 {
   "last_run": {
-    "started_at": "2026-12-08T13:29:29.792Z",
-    "finished_at": "2026-12-08T13:29:39.033Z",
-    "duration_ms": 9241,
+    "started_at": "2026-12-09T15:09:54.541Z",
+    "finished_at": "2026-12-09T15:10:03.589Z",
+    "duration_ms": 9048,
     "sources_checked": 10,
     "sources_failed": 0,
-    "changes_detected": 0
+    "changes_detected": 1
   },
   "events": [
+    {
+      "id": "evt_709fd20e14664453718a",
+      "entity_type": "examination",
+      "entity_id": "exam_iat",
+      "entity_name": "IISER Aptitude Test (IAT)",
+      "event_type": "general_update",
+      "title": "Unverified update on IISER Aptitude Test (IAT)",
+      "date": "2026-12-09",
+      "date_only": true,
+      "verification_status": "unverified",
+      "source_url": "https://www.iiseradmission.in/",
+      "evidence": "+ Eligibility Criteria Soon | Eligibility Criteria & Performance Requirements Soon | Notices & Announcements Soon | Official circulars and admission updates | Berhampur, Bhopal, Kolkata, Mohali, Pune, TVM, and Tirupati | Videos of IISER graduates on PhDs, research, faculty roles and industry careers | Frequently Asked Questions (FAQs) | Detailed answers for candidates and parents\n- Eligibility Criteria | Apply Online Now | Eligibility Criteria & Performance Requirements | Notices & Anno",
+      "detected_at": "2026-12-09T15:09:54.541Z"
+    },
     {
       "id": "evt_cc5612842a996c58d5d8",
       "entity_type": "university",
