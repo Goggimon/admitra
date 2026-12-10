@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0-github-native",
-  "generated_at": "2026-12-09T15:10:03.589Z",
+  "generated_at": "2026-12-10T17:02:13.534Z",
   "timezone": "Asia/Kolkata",
   "sources": [
     {
@@ -18,7 +18,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-09T15:09:54.541Z",
+        "last_successful_check": "2026-12-10T17:02:04.313Z",
         "last_detected_change": "2026-12-01T19:38:58.516Z",
         "previous_verified_date": null,
         "current_verified_date": "2027-06-10"
@@ -39,7 +39,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-09T15:09:54.541Z",
+        "last_successful_check": "2026-12-10T17:02:04.313Z",
         "last_detected_change": "2026-12-04T03:23:33.440Z",
         "previous_verified_date": null,
         "current_verified_date": "2026-11-26"
@@ -60,7 +60,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-09T15:09:54.541Z",
+        "last_successful_check": "2026-12-10T17:02:04.313Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-05-23"
@@ -81,7 +81,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-09T15:09:54.541Z",
+        "last_successful_check": "2026-12-10T17:02:04.313Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": null
@@ -97,13 +97,13 @@
       "adapter": "generic_static_html",
       "active": true,
       "http_status": "200",
-      "content_hash": "ca97d6e2fabf2ca29cde889b55946878b2034247fb2a0c160163b688921eee0c",
+      "content_hash": "fa2fee8f92659add946e33abbe0ecf5cccc8bb0b43ca13a4bbb3cb4245c9e211",
       "last_excerpt": "B.Tech 2027-28 Admissions Open | VITEEE 2027 Applications \r\n Beware of fraudulent calls, emails, SMS, WhatsApp, and social media\r\n messages claiming direct admission to VIT Group of Institutes.\r\n Do not fall for such false claims. Admissions are based strictly on\r\n merit. We do not have any agents or outside representatives.\r\n For authentic information, visit our official website:\r\n www.vit.ac.in\r\n Public Notice: Fake Admission Alert \r\n Click here \r\n Step-by-Step Guide to Filling Out the VITEEE-2027 Application Form \r\n Click here \r\n VITEEE 2027 \r\n VIT\r\n Engineering Entrance Examination\n B.Tech. Admissions - 2027 \r\n Registration / Login\n Signup\n Login\n Select Gender \r\n Male \r\n Female \r\n Transgender \r\n Select Residential Status \r\n Indian \r\n OCI \r\n NRI \r\n I authorize VIT to use\r\n my mobile no./e-mail id/ connected social media\r\n platform overriding DND status. \r\n Register \r\n Login \r\n Forgot\r\n your password ? \r\n VIT Engineering Entrance\r\n Examination\n Vellore Institute of Technology Engineering Entrance Examination\r\n (VITEEE) is conducted for admission to undergraduate engineering\r\n programmes in VIT group of Institutions. VITEEE will be conducted\r\n between 27 th April and 02 nd May 20",
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-09T15:09:54.541Z",
-        "last_detected_change": null,
+        "last_successful_check": "2026-12-10T17:02:04.313Z",
+        "last_detected_change": "2026-12-10T17:02:04.313Z",
         "previous_verified_date": null,
         "current_verified_date": "2027-03-31"
       }
@@ -123,7 +123,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-09T15:09:54.541Z",
+        "last_successful_check": "2026-12-10T17:02:04.313Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": null
@@ -144,7 +144,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-09T15:09:54.541Z",
+        "last_successful_check": "2026-12-10T17:02:04.313Z",
         "last_detected_change": "2026-12-09T15:09:54.541Z",
         "previous_verified_date": null,
         "current_verified_date": null
@@ -165,7 +165,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-09T15:09:54.541Z",
+        "last_successful_check": "2026-12-10T17:02:04.313Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-01-13"
@@ -186,7 +186,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-09T15:09:54.541Z",
+        "last_successful_check": "2026-12-10T17:02:04.313Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-01-22"
@@ -207,7 +207,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-09T15:09:54.541Z",
+        "last_successful_check": "2026-12-10T17:02:04.313Z",
         "last_detected_change": "2026-12-04T03:23:33.440Z",
         "previous_verified_date": null,
         "current_verified_date": "2026-12-11"

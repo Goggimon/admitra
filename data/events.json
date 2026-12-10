@@ -1,13 +1,27 @@
 {
   "last_run": {
-    "started_at": "2026-12-09T15:09:54.541Z",
-    "finished_at": "2026-12-09T15:10:03.589Z",
-    "duration_ms": 9048,
+    "started_at": "2026-12-10T17:02:04.313Z",
+    "finished_at": "2026-12-10T17:02:13.534Z",
+    "duration_ms": 9221,
     "sources_checked": 10,
     "sources_failed": 0,
     "changes_detected": 1
   },
   "events": [
+    {
+      "id": "evt_f0502cf63304a9cd7e4c",
+      "entity_type": "examination",
+      "entity_id": "exam_viteee",
+      "entity_name": "VITEEE",
+      "event_type": "general_update",
+      "title": "Unverified update on VITEEE",
+      "date": "2026-12-10",
+      "date_only": true,
+      "verification_status": "unverified",
+      "source_url": "https://viteee.vit.ac.in/",
+      "evidence": "+ between 27 th April and 02 nd May 2027 (tentatively) at | designated centres across India and Abroad (Number of days will vary for test | cities). The duration of the examination will be 2 hours. Candidates | can appear only once for VITEEE-2027 and any violation will lead | to cancellation of application and admission. | All the questions will be Multiple Choice Questions, four marks | for each correct answer, minus one mark for each wrong answer | and zero mark for unanswered / marked for review.\n- between 27 th April and 02 nd May 20",
+      "detected_at": "2026-12-10T17:02:04.313Z"
+    },
     {
       "id": "evt_709fd20e14664453718a",
       "entity_type": "examination",
