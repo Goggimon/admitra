@@ -1,13 +1,41 @@
 {
   "last_run": {
-    "started_at": "2026-12-13T16:18:49.649Z",
-    "finished_at": "2026-12-13T16:19:12.620Z",
-    "duration_ms": 22971,
+    "started_at": "2026-12-14T17:44:55.276Z",
+    "finished_at": "2026-12-14T17:45:03.706Z",
+    "duration_ms": 8430,
     "sources_checked": 10,
-    "sources_failed": 1,
-    "changes_detected": 0
+    "sources_failed": 0,
+    "changes_detected": 2
   },
   "events": [
+    {
+      "id": "evt_833973843ee6ad5e8d35",
+      "entity_type": "examination",
+      "entity_id": "exam_iat",
+      "entity_name": "IISER Aptitude Test (IAT)",
+      "event_type": "reg_dates_announced",
+      "title": "Official Announcement: Computer Based Test (CBT) on June 6, 2027, 60 questions in Bio, Chem, Math, Phys",
+      "date": "2026-12-14",
+      "date_only": true,
+      "verification_status": "announced",
+      "source_url": "https://www.iiseradmission.in/",
+      "evidence": "+ Computer Based Test (CBT) on June 6, 2027, 60 questions in Bio, Chem, Math, Phys | Application deadlines, IAT 2027 exam date (June 6, 2027), answer key, and counselling rounds | Notices & Announcements Soon | Official circulars and admission updates | Berhampur, Bhopal, Kolkata, Mohali, Pune, TVM, and Tirupati | Videos of IISER graduates on PhDs, research, faculty roles and industry careers | Frequently Asked Questions (FAQs) | Detailed answers for candidates and parents\n- Computer Based Test (CBT), 60 questions in Bio, Chem, Math, Phys | Application deadlines, exam dates, answer key, and counselling rounds | Notices & Announcement",
+      "detected_at": "2026-12-14T17:44:55.276Z"
+    },
+    {
+      "id": "evt_1a2391f6c2bf561199ef",
+      "entity_type": "examination",
+      "entity_id": "exam_bitsat",
+      "entity_name": "BITSAT",
+      "event_type": "general_update",
+      "title": "Unverified update on BITSAT",
+      "date": "2026-12-14",
+      "date_only": true,
+      "verification_status": "unverified",
+      "source_url": "https://www.bitsadmission.com/FD/FD.html",
+      "evidence": "+ The First Degree (B.E.,M.Sc. & B.Pharm.) Admission cycle for Academic Year 2027-2028 will open in December 2026 (tentatively). | This admission pathway is exclusively available to students who are board-toppers in their respective state or central boards, provided they meet the required eligibility criteria. Click to know more. | International Student Admission (ISA) Scheme | International applicants (non-Indian passport holders) are admitted based on their SAT scores through the ISA Scheme. Click to know more. | Important Links: | Alert: Beware of Admission Scam &#10095; | Click here to Apply/Login &#10095; | BITSAT Brochure &#10095;\n- The First Degree (B.E.,M.Sc. & B.Pharm.) Admission cycle for Academic Year 2026-2027 is now closed. All applicable refunds will be made soon as per the timeline written in the offer letters. | This admission pathway is exclusively available to s",
+      "detected_at": "2026-12-14T17:44:55.276Z"
+    },
     {
       "id": "evt_f0502cf63304a9cd7e4c",
       "entity_type": "examination",
