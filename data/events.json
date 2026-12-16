@@ -1,13 +1,41 @@
 {
   "last_run": {
-    "started_at": "2026-12-15T21:55:00.208Z",
-    "finished_at": "2026-12-15T21:55:10.079Z",
-    "duration_ms": 9871,
+    "started_at": "2026-12-16T13:37:17.105Z",
+    "finished_at": "2026-12-16T13:37:25.470Z",
+    "duration_ms": 8365,
     "sources_checked": 10,
     "sources_failed": 0,
-    "changes_detected": 0
+    "changes_detected": 2
   },
   "events": [
+    {
+      "id": "evt_ec4b271eabfcce505729",
+      "entity_type": "university",
+      "entity_id": "uni_manchester",
+      "entity_name": "UK Universities (UCAS)",
+      "event_type": "general_update",
+      "title": "Unverified update on UK Universities (UCAS)",
+      "date": "2026-12-16",
+      "date_only": true,
+      "verification_status": "unverified",
+      "source_url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+      "evidence": "+ Maximise your options: Submit by the 13 January deadline | Submit your UCAS application by 13 January to guarantee equal consideration by universities and colleges. We're here to help you get your application ready and submitted by the deadline, so you don't miss out on your choices. | Complete your application | (18:00 UK time) Equal consideration date for applications to the universities of Oxford and Cambridge, and for most courses in medicine, dentistry, and veterinary medicine/science | You can add choices with a different deadline later, but don’t forget you can only have five choices in total. | 15 Dec | 18:00 (UK time) Application date for PGCE teacher training courses in Wales | 2027\n- (18:00 UK time) Equal consideration date for applications to the universi",
+      "detected_at": "2026-12-16T13:37:17.105Z"
+    },
+    {
+      "id": "evt_7766664c4edd159dac66",
+      "entity_type": "examination",
+      "entity_id": "exam_comedk",
+      "entity_name": "COMEDK UGET",
+      "event_type": "reg_dates_announced",
+      "title": "Official Announcement: Click Here for Notification of COMEDK UGET 2027 Exam Date",
+      "date": "2026-12-16",
+      "date_only": true,
+      "verification_status": "announced",
+      "source_url": "https://www.comedk.org/",
+      "evidence": "+ Click Here for Notification of COMEDK UGET 2027 Exam Date | Click Here for Notification of COMEDK UGET 2027 Exam Date | Click Here for Notification of COMEDK UGET 2027 Exam Date Notified on 14.12.2026 | UGET – 2026 | UGET Engineering – 2026 | Under Graduate Entrance Test 2026 (UGET - 2026) for admission to undergraduate engineering courses. | Engineering Institutions | Architecture Institutions\n- Counselling Process Document-2026 | Counselling Process Quick Guide-2026 | Frequently Asked Questions (FAQs) | Round 3 Allotment | Notification for Architecture 2026 Registration & Counselling Process Notified on 22.06.2026",
+      "detected_at": "2026-12-16T13:37:17.105Z"
+    },
     {
       "id": "evt_833973843ee6ad5e8d35",
       "entity_type": "examination",
