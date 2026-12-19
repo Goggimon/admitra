@@ -1,13 +1,27 @@
 {
   "last_run": {
-    "started_at": "2026-12-18T08:33:20.299Z",
-    "finished_at": "2026-12-18T08:33:29.446Z",
-    "duration_ms": 9147,
+    "started_at": "2026-12-19T08:13:36.475Z",
+    "finished_at": "2026-12-19T08:13:44.797Z",
+    "duration_ms": 8322,
     "sources_checked": 10,
     "sources_failed": 0,
-    "changes_detected": 0
+    "changes_detected": 1
   },
   "events": [
+    {
+      "id": "evt_0af515cf38f0aabff281",
+      "entity_type": "examination",
+      "entity_id": "exam_bitsat",
+      "entity_name": "BITSAT",
+      "event_type": "general_update",
+      "title": "Unverified update on BITSAT",
+      "date": "2026-12-19",
+      "date_only": true,
+      "verification_status": "unverified",
+      "source_url": "https://www.bitsadmission.com/FD/FD.html",
+      "evidence": "+ Notice:- Application form will be live by 21-DEC-2026. | This admission pathway is exclusively available to students who are board-toppers in their respective state or central boards, provided they meet the required eligibility criteria. Click to know more. | International Student Admission (ISA) Scheme | International applicants (non-Indian passport holders) are admitted based on their SAT scores through the ISA Scheme. Click to know more. | Important Links: | Alert: Beware of Admission Scam &#10095; | Click here to Apply/Login &#10095; | BITSAT Brochure &#10095;\n- The First Degree (B.E.,M.Sc. & B.Pharm.) Admission cycle for Academic Year 2027-2028 will open in December 2026 (tentatively). | This admission pathway is exclusively available to students who are board-toppers in their respective state or centr",
+      "detected_at": "2026-12-19T08:13:36.475Z"
+    },
     {
       "id": "evt_ec4b271eabfcce505729",
       "entity_type": "university",
