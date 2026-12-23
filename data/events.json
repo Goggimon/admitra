@@ -1,13 +1,27 @@
 {
   "last_run": {
-    "started_at": "2026-12-22T09:17:18.394Z",
-    "finished_at": "2026-12-22T09:17:27.200Z",
-    "duration_ms": 8806,
+    "started_at": "2026-12-23T08:56:00.179Z",
+    "finished_at": "2026-12-23T08:56:07.760Z",
+    "duration_ms": 7581,
     "sources_checked": 10,
     "sources_failed": 0,
     "changes_detected": 1
   },
   "events": [
+    {
+      "id": "evt_92cd6cd31920efadb6bf",
+      "entity_type": "examination",
+      "entity_id": "exam_comedk",
+      "entity_name": "COMEDK UGET",
+      "event_type": "general_update",
+      "title": "Unverified update on COMEDK UGET",
+      "date": "2026-12-23",
+      "date_only": true,
+      "verification_status": "unverified",
+      "source_url": "https://www.comedk.org/",
+      "evidence": "+ COMEDK has been assigned the task of organising a common entrance test for the academic year 2027-2028. | UGET – 2027 | UGET Engineering – 2027 | Under Graduate Entrance Test 2027 (UGET - 2027) for admission to undergraduate engineering courses. | ComedKares is an initiative by ComedK to help students of engineering, dental, and medical colleges choose the right career by building their competitiveness and exposing them to various opportunities available in the industry. | ComedKares offers courses designed along with industry experts and endorsed by VTU that will enhance the learner's 21st-century skills while also giving access to machines, tools and mentors to build products and solutions that positively impact the community. | Visit Website | UGET Engineering – 2027\n- COMEDK has been assigned the task of organising a common entrance test for the academic year 2026-2027. | UGET – 2026 | UGET Engineering – 2026 | Under Graduate Entrance Test 2026 (UGET - 2026) for admission to unde",
+      "detected_at": "2026-12-23T08:56:00.179Z"
+    },
     {
       "id": "evt_5f402110ed0f46de3c97",
       "entity_type": "examination",
