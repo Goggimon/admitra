@@ -1,13 +1,27 @@
 {
   "last_run": {
-    "started_at": "2026-12-24T09:03:34.050Z",
-    "finished_at": "2026-12-24T09:03:42.282Z",
-    "duration_ms": 8232,
+    "started_at": "2026-12-25T09:16:24.970Z",
+    "finished_at": "2026-12-25T09:16:32.836Z",
+    "duration_ms": 7866,
     "sources_checked": 10,
     "sources_failed": 0,
-    "changes_detected": 0
+    "changes_detected": 1
   },
   "events": [
+    {
+      "id": "evt_5ecd127c652c16879158",
+      "entity_type": "examination",
+      "entity_id": "exam_bitsat",
+      "entity_name": "BITSAT",
+      "event_type": "general_update",
+      "title": "Unverified update on BITSAT",
+      "date": "2026-12-25",
+      "date_only": true,
+      "verification_status": "unverified",
+      "source_url": "https://www.bitsadmission.com/FD/FD.html",
+      "evidence": "+ Notice:- Application form will be live by 28-DEC-2026 (tentative). | This admission pathway is exclusively available to students who are board-toppers in their respective state or central boards, provided they meet the required eligibility criteria. Click to know more. | International Student Admission (ISA) Scheme | International applicants (non-Indian passport holders) are admitted based on their SAT scores through the ISA Scheme. Click to know more. | Important Links: | Alert: Beware of Admission Scam &#10095; | Click here to Apply/Login &#10095; | BITSAT Brochure &#10095;\n- Notice:- Application form will be live by 23-DEC-2026 (tentative). | This admission pathway is exclusively available to students who are board-toppers in their respective state or central boards, provided they meet the required eligibility crite",
+      "detected_at": "2026-12-25T09:16:24.970Z"
+    },
     {
       "id": "evt_92cd6cd31920efadb6bf",
       "entity_type": "examination",

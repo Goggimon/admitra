@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0-github-native",
-  "generated_at": "2026-12-24T09:03:42.282Z",
+  "generated_at": "2026-12-25T09:16:32.836Z",
   "timezone": "Asia/Kolkata",
   "sources": [
     {
@@ -18,7 +18,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-24T09:03:34.050Z",
+        "last_successful_check": "2026-12-25T09:16:24.970Z",
         "last_detected_change": "2026-12-01T19:38:58.516Z",
         "previous_verified_date": null,
         "current_verified_date": "2027-06-10"
@@ -39,7 +39,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-24T09:03:34.050Z",
+        "last_successful_check": "2026-12-25T09:16:24.970Z",
         "last_detected_change": "2026-12-04T03:23:33.440Z",
         "previous_verified_date": null,
         "current_verified_date": "2026-11-26"
@@ -60,7 +60,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-24T09:03:34.050Z",
+        "last_successful_check": "2026-12-25T09:16:24.970Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-05-23"
@@ -76,13 +76,13 @@
       "adapter": "generic_static_html",
       "active": true,
       "http_status": "200",
-      "content_hash": "58d94887f540ed0284ef733c8d36969de2f73f7dce31320609f34c3485ded4fa",
-      "last_excerpt": "Notice:- Application form will be live by 23-DEC-2026 (tentative).\r\n Beware of fraudulent calls, emails, SMS, and social media messages claiming to offer direct admission to BITS Pilani. Do not fall prey for such false claims. If you come across any, please report them to the admission office immediately. Remember, https://admissions.bits-pilani.ac.in/ is the only official website for BITS Pilani admissions. Click here for more details. \r\n How to Join BITS Pilani's First Degree Programmes (B.E., M.Sc. & B.Pharm.)\n Admission to BITS Pilani's First Degree Programmes (B.E., M.Sc. & B.Pharm.) is available through primarily following distinct pathways.\n Through BITS Admission Test (BITSAT)\n The BITS Admission Test (BITSAT) is a highly competitive exam for admission into B.E., M.Sc., and B.Pharm Programmes at BITS Pilani. Additionally, it serves as a pathway for entry into the BITS-RMIT, BITS-UB, BITS-ISU, BITS-CSP and BITS-RPI 2+2 Programmes. Scroll down to learn more. \n Direct Admission for Board Toppers scheme\n This admission pathway is exclusively available to students who are board-toppers in their respective state or central boards, provided they meet the required eligibility crite",
+      "content_hash": "a0f297c6591a206642e1fabbe496e16c7f6d016ed8f05b3865e2dedebe1c9d5f",
+      "last_excerpt": "Notice:- Application form will be live by 28-DEC-2026 (tentative).\r\n Beware of fraudulent calls, emails, SMS, and social media messages claiming to offer direct admission to BITS Pilani. Do not fall prey for such false claims. If you come across any, please report them to the admission office immediately. Remember, https://admissions.bits-pilani.ac.in/ is the only official website for BITS Pilani admissions. Click here for more details. \r\n How to Join BITS Pilani's First Degree Programmes (B.E., M.Sc. & B.Pharm.)\n Admission to BITS Pilani's First Degree Programmes (B.E., M.Sc. & B.Pharm.) is available through primarily following distinct pathways.\n Through BITS Admission Test (BITSAT)\n The BITS Admission Test (BITSAT) is a highly competitive exam for admission into B.E., M.Sc., and B.Pharm Programmes at BITS Pilani. Additionally, it serves as a pathway for entry into the BITS-RMIT, BITS-UB, BITS-ISU, BITS-CSP and BITS-RPI 2+2 Programmes. Scroll down to learn more. \n Direct Admission for Board Toppers scheme\n This admission pathway is exclusively available to students who are board-toppers in their respective state or central boards, provided they meet the required eligibility crite",
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-24T09:03:34.050Z",
-        "last_detected_change": "2026-12-22T09:17:18.394Z",
+        "last_successful_check": "2026-12-25T09:16:24.970Z",
+        "last_detected_change": "2026-12-25T09:16:24.970Z",
         "previous_verified_date": null,
         "current_verified_date": null
       }
@@ -102,7 +102,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-24T09:03:34.050Z",
+        "last_successful_check": "2026-12-25T09:16:24.970Z",
         "last_detected_change": "2026-12-10T17:02:04.313Z",
         "previous_verified_date": null,
         "current_verified_date": "2027-03-31"
@@ -123,7 +123,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-24T09:03:34.050Z",
+        "last_successful_check": "2026-12-25T09:16:24.970Z",
         "last_detected_change": "2026-12-23T08:56:00.179Z",
         "previous_verified_date": null,
         "current_verified_date": null
@@ -144,7 +144,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-24T09:03:34.050Z",
+        "last_successful_check": "2026-12-25T09:16:24.970Z",
         "last_detected_change": "2026-12-14T17:44:55.276Z",
         "previous_verified_date": null,
         "current_verified_date": null
@@ -165,7 +165,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-24T09:03:34.050Z",
+        "last_successful_check": "2026-12-25T09:16:24.970Z",
         "last_detected_change": "2026-12-16T13:37:17.105Z",
         "previous_verified_date": null,
         "current_verified_date": "2027-01-13"
@@ -186,7 +186,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-24T09:03:34.050Z",
+        "last_successful_check": "2026-12-25T09:16:24.970Z",
         "last_detected_change": null,
         "previous_verified_date": null,
         "current_verified_date": "2027-01-22"
@@ -207,7 +207,7 @@
       "consecutive_failures": 0,
       "last_error": null,
       "verification_history": {
-        "last_successful_check": "2026-12-24T09:03:34.050Z",
+        "last_successful_check": "2026-12-25T09:16:24.970Z",
         "last_detected_change": "2026-12-04T03:23:33.440Z",
         "previous_verified_date": null,
         "current_verified_date": "2026-12-11"
