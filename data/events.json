@@ -1,13 +1,41 @@
 {
   "last_run": {
-    "started_at": "2026-12-28T10:01:37.645Z",
-    "finished_at": "2026-12-28T10:01:45.505Z",
-    "duration_ms": 7860,
+    "started_at": "2026-12-29T09:47:56.799Z",
+    "finished_at": "2026-12-29T09:48:07.686Z",
+    "duration_ms": 10887,
     "sources_checked": 10,
     "sources_failed": 0,
-    "changes_detected": 0
+    "changes_detected": 2
   },
   "events": [
+    {
+      "id": "evt_a24029ff97d39c94aa4a",
+      "entity_type": "examination",
+      "entity_id": "exam_iat",
+      "entity_name": "IISER Aptitude Test (IAT)",
+      "event_type": "general_update",
+      "title": "Unverified update on IISER Aptitude Test (IAT)",
+      "date": "2026-12-29",
+      "date_only": true,
+      "verification_status": "unverified",
+      "source_url": "https://www.iiseradmission.in/",
+      "evidence": "+ Eligibility Criteria | Eligibility Criteria & Performance Requirements | Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats | Notices & Announcements Soon | Official circulars and admission updates | Berhampur, Bhopal, Kolkata, Mohali, Pune, TVM, and Tirupati | Videos of IISER graduates on PhDs, research, faculty roles and industry careers | Frequently Asked Questions (FAQs)\n- Eligibility Criteria Soon | Eligibility Criteria & Performance Requirements Soon | Information Brochures (English/Hindi), OBC-NCL, EWS, SC/",
+      "detected_at": "2026-12-29T09:47:56.799Z"
+    },
+    {
+      "id": "evt_3f79c1c4eb7966f04c1e",
+      "entity_type": "examination",
+      "entity_id": "exam_bitsat",
+      "entity_name": "BITSAT",
+      "event_type": "general_update",
+      "title": "Unverified update on BITSAT",
+      "date": "2026-12-29",
+      "date_only": true,
+      "verification_status": "unverified",
+      "source_url": "https://www.bitsadmission.com/FD/FD.html",
+      "evidence": "+ BITSAT-2027 Application form is live. [ Click here ] to apply. | This admission pathway is exclusively available to students who are board-toppers in their respective state or central boards, provided they meet the required eligibility criteria. Click to know more. | International Student Admission (ISA) Scheme | International applicants (non-Indian passport holders) are admitted based on their SAT scores through the ISA Scheme. Click to know more. | Important Links: | Alert: Beware of Admission Scam &#10095; | Click here to Apply/Login &#10095; | BITSAT Brochure &#10095;\n- Notice:- Application form will be live by 28-DEC-2026 (tentative). | This admission pathway is exclusively available to students who are board-toppers in their respective state or central boards, provided they meet the required eligibility crite",
+      "detected_at": "2026-12-29T09:47:56.799Z"
+    },
     {
       "id": "evt_a7ba978b2bf4a7b5b9ea",
       "entity_type": "examination",
