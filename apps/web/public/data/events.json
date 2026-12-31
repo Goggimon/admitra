@@ -1,13 +1,27 @@
 {
   "last_run": {
-    "started_at": "2026-12-30T09:38:49.243Z",
-    "finished_at": "2026-12-30T09:38:57.876Z",
-    "duration_ms": 8633,
+    "started_at": "2026-12-31T09:39:35.986Z",
+    "finished_at": "2026-12-31T09:39:43.310Z",
+    "duration_ms": 7324,
     "sources_checked": 10,
     "sources_failed": 0,
     "changes_detected": 1
   },
   "events": [
+    {
+      "id": "evt_39f4e332efa25ccf798a",
+      "entity_type": "examination",
+      "entity_id": "exam_iat",
+      "entity_name": "IISER Aptitude Test (IAT)",
+      "event_type": "general_update",
+      "title": "Unverified update on IISER Aptitude Test (IAT)",
+      "date": "2026-12-31",
+      "date_only": true,
+      "verification_status": "unverified",
+      "source_url": "https://www.iiseradmission.in/",
+      "evidence": "+ Notices & Updates | Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD formats | Notices & Announcements | Official circulars and admission updates | Berhampur, Bhopal, Kolkata, Mohali, Pune, TVM, and Tirupati | Videos of IISER graduates on PhDs, research, faculty roles and industry careers | Frequently Asked Questions (FAQs) | Detailed answers for candidates and parents\n- Notices & Updates Soon | Information Brochures (English/Hindi), OBC-NCL, EWS, SC/ST, PwD fo",
+      "detected_at": "2026-12-31T09:39:35.986Z"
+    },
     {
       "id": "evt_f48c2b1b874f7de4f64b",
       "entity_type": "examination",
